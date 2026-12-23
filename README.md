@@ -10,8 +10,7 @@
 
 ### About Me
 
-Building projects around SQL, Python, and Power BI while working through a self-directed   
-Data Analyst roadmap.
+Building projects around SQL, Python, and Power BI while working through a self-directed Data Analyst roadmap.
 
  &nbsp;I'm currently not working on anything particular**  
  &nbsp;I'm currently learning **Advanced SQL, Python/pandas, and Power BI through a self-directed Data Analyst roadmap**  
