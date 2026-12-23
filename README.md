@@ -11,7 +11,7 @@
 ### About Me
 
 Building projects around SQL, Python, and Power BI while working through a self-directed   
-Data Analyst roadmap. Active in GDG Pune, GDG Cloud Pune, and the NVIDIA Developer Program.
+Data Analyst roadmap.
 
  &nbsp;I'm currently not working on anything particular**  
  &nbsp;I'm currently learning **Advanced SQL, Python/pandas, and Power BI through a self-directed Data Analyst roadmap**  
